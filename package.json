@@ -3,9 +3,19 @@
   "module": "src/index.ts",
   "type": "module",
   "devDependencies": {
-    "@types/bun": "latest"
+    "@biomejs/biome": "2.3.5",
+    "@types/bun": "latest",
+    "husky": "^9.1.7",
+    "ultracite": "6.3.3"
   },
   "peerDependencies": {
     "typescript": "^5"
+  },
+  "dependencies": {
+    "arktype": "^2.1.26"
+  },
+  "scripts": {
+    "prepare": "husky",
+    "typecheck": "bun run tsc --noEmit"
   }
 }
